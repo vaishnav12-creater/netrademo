@@ -261,4 +261,59 @@ tbody tr.selected-row
     outline: 1px solid #438cff;
 }
 
+.rover-media {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
 
+.rover-media div {
+    display: flex;
+    flex-direction: column;
+}
+/* Separate Rover Image and Video Section */
+.rover-section {
+    margin-top: 25px;
+}
+
+/* Heading */
+.rover-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Image and Video Side by Side */
+.rover-media {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.rover-media div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.rover-media h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.rover-media img,
+.rover-media video {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .rover-media {
+        flex-direction: column;
+    }
+
+    .rover-media div {
+        width: 100%;
+    }
+}
